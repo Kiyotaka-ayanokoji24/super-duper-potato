@@ -1,0 +1,10 @@
+-- Game: Steam App 1817490
+-- DLCs Included: 0
+-- --------------------------------------------------
+
+addappid(1817490)
+addappid(1817491,0,"e8a0b69343b9b3297a7db08e084898fd14130435cf9b95a9e77b794a430e66a0")
+--[[
+This file Generated using fares.top Website 
+-----> join discord Server : https://discord.gg/farestopp 
+]]
